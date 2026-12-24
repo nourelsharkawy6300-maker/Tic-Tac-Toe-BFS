@@ -117,7 +117,7 @@ ALGORITHMS = [
     {
         "id": "IDS",
         "name": "Iterative Deepening Search",
-        "owner": "Mariam Zaki",
+        "owner": "Nour & Mostafa",
         "type": "Uninformed",
         "structure": "Repeated DLS",
         "optimal": "Yes",
@@ -128,7 +128,7 @@ ALGORITHMS = [
     {
         "id": "Greedy",
         "name": "Greedy Best-First Search",
-        "owner": "Mohamed & Mohamed",
+        "owner": "Mohamed Wael & Mohamed Gabr",
         "type": "Informed",
         "structure": "Heuristic h(n)",
         "optimal": "No",

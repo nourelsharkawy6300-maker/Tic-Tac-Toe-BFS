@@ -6,7 +6,7 @@ Interactive Tic-Tac-Toe workbench comparing classical AI search algorithms with 
 
     python main.py
 
-Starts a local Python `ThreadingHTTPServer` and opens the web interface automatically. Each algorithm file (`BFS.py`, `DFS.py`, `IDS.py`, `Tic tac toe DLS`) and `problem.py` can also run standalone.
+Starts a local Python `ThreadingHTTPServer` and opens the web interface automatically. Each algorithm file (`BFS.py`, `DFS.py`, `IDS.py`, `Tic tac toe DLS`, `Tic Tac Toe Greedy.py`) and `problem.py` can also run standalone.
 
 ## Run Automated Tests
 
@@ -21,14 +21,5 @@ Starts a local Python `ThreadingHTTPServer` and opens the web interface automati
 | **BFS** | `BFS.py` | Mariam Kamal | Queue (`deque`) | O(b^d) | O(b^d) | Yes |
 | **DFS** | `DFS.py` | Malak Elshaikh | Recursion / Stack | O(b^m) | O(b*m) | Full Tree |
 | **DLS** | `DLS.py` (`Tic tac toe DLS`) | Mariam Zaki | Depth-Limited Search | O(b^l) | O(b*l) | No |
-| **IDS** | `IDS.py` | Mariam Zaki | Repeated DLS | O(b^d) | O(b*d) | Yes |
-| **Greedy** | `Greedy.py` *(pending)* | Mohamed & Mohamed | Heuristic h(n) | O(b^m) | O(b^m) | No |
-
-## How to Plug In Greedy.py
-
-Drop `Greedy.py` next to `main.py` with the signature below and the UI + Benchmark activate automatically:
-
-    def greedy_move(board, return_stats=False):
-        # board: 9-item list containing "", "X", or "O"
-        # return best_move (0..8), or (best_move, {"nodes": count, "depth": 1})
-        ...
+| **IDS** | `IDS.py` | Nour & Mostafa | Repeated DLS | O(b^d) | O(b*d) | Yes |
+| **Greedy** | `Greedy.py` (`Tic Tac Toe Greedy.py`) | Mohamed Wael & Mohamed Gabr | Heuristic h(n) | O(b^m) | O(b*m) | No |
