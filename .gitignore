@@ -1,4 +1,14 @@
 __pycache__/
-*.pyc
+*.py[cod]
+*.log
+*.tmp
+*.bak
+.venv/
+venv/
+.pytest_cache/
 .vscode/
-.vercel
+.idea/
+.vercel/
+Thumbs.db
+.DS_Store
+.env*
