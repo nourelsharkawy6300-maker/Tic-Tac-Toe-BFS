@@ -117,7 +117,7 @@ ALGORITHMS = [
     {
         "id": "IDS",
         "name": "Iterative Deepening Search",
-        "owner": "Nour & Mostafa",
+        "owner": "Nour & Elgohary",
         "type": "Uninformed",
         "structure": "Repeated DLS",
         "optimal": "Yes",
@@ -141,7 +141,7 @@ ALGORITHMS = [
 
 TEAM_ROLES = {
     "gui": "Nour",
-    "problem_setup": "Mostafa",
+    "problem_setup": "Elgohary",
 }
 
 def is_algo_ready(algo_id):
@@ -383,7 +383,7 @@ class GameHandler(BaseHTTPRequestHandler):
                     })
 
             self.send_json({
-                "owner": TEAM_ROLES.get("problem_setup", "Mostafa"),
+                "owner": TEAM_ROLES.get("problem_setup", "Elgohary"),
                 "is_goal": is_goal(board),
                 "is_goal_x": is_goal(board, HUMAN),
                 "is_goal_o": is_goal(board, COMPUTER),

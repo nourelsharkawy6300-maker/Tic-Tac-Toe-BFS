@@ -1,6 +1,6 @@
 """
 Tic-Tac-Toe Problem Setup
-Owner: Mostafa
+Owner: Elgohary
 Defines the state representation, goal test, neighbor generation, and path reconstruction.
 """
 

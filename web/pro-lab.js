@@ -191,7 +191,7 @@
     }
   }
 
-  // --- 2. Live problem.py Inspector (Mostafa) ---
+  // --- 2. Live problem.py Inspector (Elgohary) ---
   async function refreshProblemInspector() {
     const api = lab();
     const panel = $("problemInspectorPanel");
@@ -801,7 +801,7 @@
     if (!api || !bar) return;
     const state = api.getState();
     const guiOwner = state.roles?.gui || "Nour";
-    const probOwner = state.roles?.problem_setup || "Mostafa";
+    const probOwner = state.roles?.problem_setup || "Elgohary";
     const readyCount = state.algorithms.filter((a) => a.ready).length;
     bar.innerHTML = `
       <span><strong>Web GUI &amp; Server (Bonus):</strong> ${guiOwner} &nbsp;\u00b7&nbsp; <strong>Problem Setup (problem.py):</strong> ${probOwner}</span>

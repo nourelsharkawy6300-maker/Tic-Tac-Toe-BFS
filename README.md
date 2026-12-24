@@ -17,9 +17,9 @@ Starts a local Python `ThreadingHTTPServer` and opens the web interface automati
 | Role / Algorithm | File | Team Member(s) | Data Structure / Scope | Time | Space | Optimal |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Web GUI & Server (Bonus)** | `main.py`, `web/` | Nour | Local HTTP API, Benchmark, 1v1 & AI vs AI | — | — | — |
-| **Problem Setup** | `problem.py` | Mostafa | `is_goal`, `get_neighbors`, `construct_path` | — | — | — |
+| **Problem Setup** | `problem.py` | Elgohary | `is_goal`, `get_neighbors`, `construct_path` | — | — | — |
 | **BFS** | `BFS.py` | Mariam Kamal | Queue (`deque`) | O(b^d) | O(b^d) | Yes |
 | **DFS** | `DFS.py` | Malak Elshaikh | Recursion / Stack | O(b^m) | O(b*m) | Full Tree |
 | **DLS** | `DLS.py` (`Tic tac toe DLS`) | Mariam Zaki | Depth-Limited Search | O(b^l) | O(b*l) | No |
-| **IDS** | `IDS.py` | Nour & Mostafa | Repeated DLS | O(b^d) | O(b*d) | Yes |
+| **IDS** | `IDS.py` | Nour & Elgohary | Repeated DLS | O(b^d) | O(b*d) | Yes |
 | **Greedy** | `Greedy.py` (`Tic Tac Toe Greedy.py`) | Mohamed Wael & Mohamed Gabr | Heuristic h(n) | O(b^m) | O(b*m) | No |
